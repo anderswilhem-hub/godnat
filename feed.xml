@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Anders og godnat</title>
+    <link>https://anderswilhem-hub.github.io/godnat/</link>
+    <atom:link href="https://anderswilhem-hub.github.io/godnat/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>da</language>
+    <description>Godnathistorier, læst op kun til dig. Hver historie læses to gange, og bagefter spiller der rolig musik, til du sover.</description>
+    <itunes:summary>Godnathistorier, læst op kun til dig. Hver historie læses to gange, og bagefter spiller der rolig musik, til du sover.</itunes:summary>
+    <itunes:author>Anders</itunes:author>
+    <itunes:image href="https://anderswilhem-hub.github.io/godnat/cover.jpg"/>
+    <image><url>https://anderswilhem-hub.github.io/godnat/cover.jpg</url><title>Anders og godnat</title><link>https://anderswilhem-hub.github.io/godnat/</link></image>
+    <itunes:category text="Fiction"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>Yes</itunes:block>
+
+  </channel>
+</rss>
