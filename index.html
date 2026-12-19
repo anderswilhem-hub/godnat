@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Anders og godnat</title>
-<link rel="apple-touch-icon" href="cover.jpg">
+<title>Nans og godnat</title>
+<link rel="apple-touch-icon" href="cover2.jpg">
 <style>
   :root { --ink: #fbf1d8; --soft: rgba(251,241,216,0.75); --gold: #f3dca2; }
   * { box-sizing: border-box; }
@@ -30,13 +30,33 @@
   .steps ol { margin: 0; padding-left: 20px; line-height: 1.7; color: var(--soft); }
   .url { margin-top: 10px; font-size: 13px; word-break: break-all; color: var(--soft); }
   .note { margin-top: 36px; font-family: Georgia, serif; font-style: italic; color: var(--soft); }
+  .msg { display: flex; align-items: center; gap: 14px; text-align: left; margin: 0 0 28px; padding: 14px 16px; border-radius: 16px; background: rgba(255,255,255,0.08); }
+  .msg button.play { flex: none; width: 52px; height: 52px; border-radius: 50%; border: 0; background: var(--gold); color: #141c46; display: grid; place-items: center; cursor: pointer; }
+  .msg button.play svg { width: 22px; height: 22px; }
+  .msg .meta { flex: 1; min-width: 0; }
+  .msg .label { font-weight: 600; font-size: 15px; }
+  .msg .bar { margin-top: 8px; height: 4px; border-radius: 2px; background: rgba(255,255,255,0.15); overflow: hidden; }
+  .msg .fill { height: 100%; width: 0; background: var(--gold); }
+  .msg .time { margin-top: 6px; font-size: 12px; color: var(--soft); }
 </style>
 </head>
 <body>
 <main>
-  <img class="cover" src="cover.jpg" alt="Anders og godnat">
-  <h1>Anders og godnat</h1>
-  <p class="lead">Godnathistorier, læst op kun til dig.<br>Hver historie to gange, og så rolig musik, til du sover.</p>
+  <img class="cover" src="cover2.jpg" alt="Nans og godnat">
+  <h1>Nans og godnat</h1>
+  <p class="lead">Godnathistorier, læst op kun til dig.<br>Som i din yndlingspodcast læses hver fortælling<br>op to eller tre gange, efterfulgt af noget roligt musik. Rigtigt god sovning! Møs&nbsp;</p>
+
+  <div class="msg">
+    <button class="play" id="play" type="button" aria-label="Afspil beskeden">
+      <svg id="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+    </button>
+    <div class="meta">
+      <div class="label">Hør en lille besked fra mig</div>
+      <div class="bar"><div class="fill" id="fill"></div></div>
+      <div class="time" id="time">&nbsp;</div>
+    </div>
+    <audio id="voice" src="velkomst.mp3" preload="metadata"></audio>
+  </div>
 
   <a class="btn primary" href="podcast://anderswilhem-hub.github.io/godnat/feed.xml">Åbn i Podcasts</a>
   <button class="btn secondary" id="copy">Kopiér podcast-adressen</button>
@@ -52,7 +72,7 @@
     <div class="url" id="url">https://anderswilhem-hub.github.io/godnat/feed.xml</div>
   </div>
 
-  <p class="note">Sov godt ♡</p>
+  <p class="note">Sov gooooodt ♡</p>
 </main>
 <script>
   document.getElementById('copy').addEventListener('click', async (e) => {
@@ -64,6 +84,16 @@
       e.target.textContent = 'Markeret – tryk Kopiér';
     }
   });
+  const v = document.getElementById('voice'), pb = document.getElementById('play'), icon = document.getElementById('icon');
+  const fmt = (s) => { s = Math.max(0, Math.round(s || 0)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
+  const PLAY = '<path d="M8 5v14l11-7z" fill="currentColor"/>', PAUSE = '<path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/>';
+  const showTime = () => { document.getElementById('time').textContent = isFinite(v.duration) ? fmt(v.currentTime) + ' / ' + fmt(v.duration) : ''; };
+  v.addEventListener('loadedmetadata', showTime);
+  v.addEventListener('timeupdate', () => { if (v.duration) document.getElementById('fill').style.width = (100 * v.currentTime / v.duration) + '%'; showTime(); });
+  v.addEventListener('play', () => { icon.innerHTML = PAUSE; pb.setAttribute('aria-label', 'Sæt beskeden på pause'); });
+  v.addEventListener('pause', () => { icon.innerHTML = PLAY; pb.setAttribute('aria-label', 'Afspil beskeden'); });
+  v.addEventListener('ended', () => { v.currentTime = 0; });
+  pb.addEventListener('click', () => { v.paused ? v.play() : v.pause(); });
 </script>
 </body>
 </html>
