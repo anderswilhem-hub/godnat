@@ -1,26 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Anders og godnat</title>
+    <title>Nans og godnat</title>
     <link>https://anderswilhem-hub.github.io/godnat/</link>
     <atom:link href="https://anderswilhem-hub.github.io/godnat/feed.xml" rel="self" type="application/rss+xml"/>
     <language>da</language>
-    <description>Godnathistorier, læst op kun til dig. Hver historie læses to gange, og bagefter spiller der rolig musik, til du sover.</description>
-    <itunes:summary>Godnathistorier, læst op kun til dig. Hver historie læses to gange, og bagefter spiller der rolig musik, til du sover.</itunes:summary>
+    <description>Søvndyssende godnathistorier om alt det kedelige mellem himmel og jord. Som i din yndlingspodcast læses hver fortælling op to eller tre gange, efterfulgt af noget roligt musik.</description>
+    <itunes:summary>Søvndyssende godnathistorier om alt det kedelige mellem himmel og jord. Som i din yndlingspodcast læses hver fortælling op to eller tre gange, efterfulgt af noget roligt musik.</itunes:summary>
     <itunes:author>Anders</itunes:author>
-    <itunes:image href="https://anderswilhem-hub.github.io/godnat/cover.jpg"/>
-    <image><url>https://anderswilhem-hub.github.io/godnat/cover.jpg</url><title>Anders og godnat</title><link>https://anderswilhem-hub.github.io/godnat/</link></image>
+    <itunes:image href="https://anderswilhem-hub.github.io/godnat/cover2.jpg"/>
+    <image><url>https://anderswilhem-hub.github.io/godnat/cover2.jpg</url><title>Nans og godnat</title><link>https://anderswilhem-hub.github.io/godnat/</link></image>
     <itunes:category text="Fiction"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
       <item>
         <title>Hvordan man laver en podcast</title>
-        <description>Historien om hvordan denne podcast blev til - og de kedelige detaljer om lydredigering</description>
+        <description>Historien om hvordan denne podcast blev til, og de meget kedelige detaljer om lydredigering.</description>
         <itunes:episode>1</itunes:episode>
         <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/01-podcast.mp3" length="28755820" type="audio/mpeg"/>
         <guid isPermaLink="false">anders-og-godnat-01-podcast.mp3</guid>
-        <pubDate>Sat, 19 Dec 2026 20:08:54 +0000</pubDate>
+        <pubDate>Sat, 19 Dec 2026 20:14:07 +0000</pubDate>
         <itunes:explicit>false</itunes:explicit>
       </item>
       <item>
