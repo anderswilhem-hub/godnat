@@ -14,6 +14,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+      <item>
+        <title>Anders arbejder i det offentlige</title>
+        <description>En historie om en meget almindelig, og meget kedelig arbejdsdag i det offentlige.</description>
+        <itunes:episode>3</itunes:episode>
+        <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/03-detoffentlige.mp3" length="47925727" type="audio/mpeg"/>
+        <guid isPermaLink="false">anders-og-godnat-03-detoffentlige.mp3</guid>
+        <pubDate>Sat, 19 Dec 2026 11:41:25 +0000</pubDate>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
 
   </channel>
 </rss>
