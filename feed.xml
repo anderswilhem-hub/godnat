@@ -15,6 +15,15 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
       <item>
+        <title>Tre par uldsokker og et arvesmykke</title>
+        <description>En kedelig rejseberetning fra en lang, lang vandretur</description>
+        <itunes:episode>2</itunes:episode>
+        <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/02-vandreturen.mp3" length="28817678" type="audio/mpeg"/>
+        <guid isPermaLink="false">anders-og-godnat-02-vandreturen.mp3</guid>
+        <pubDate>Sat, 19 Dec 2026 20:33:43 +0000</pubDate>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+      <item>
         <title>Hvordan man laver en podcast</title>
         <description>Historien om hvordan denne podcast blev til, og de meget kedelige detaljer om lydredigering.</description>
         <itunes:episode>1</itunes:episode>
