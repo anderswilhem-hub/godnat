@@ -5,7 +5,7 @@
     <link>https://anderswilhem-hub.github.io/godnat/</link>
     <atom:link href="https://anderswilhem-hub.github.io/godnat/feed.xml" rel="self" type="application/rss+xml"/>
     <language>da</language>
-    <description>Søvndyssende godnathistorier om alt det kedelige mellem himmel og jord. Som i din yndlingspodcast læses hver fortælling op to eller tre gange, efterfulgt af noget roligt musik.</description>
+    <description>Søvndyssende godnathistorier om alt det kedelige mellem himmel og jord. Som i din yndlingspodcast, læses hver fortælling op to eller tre gange, efterfulgt af noget roligt musik.</description>
     <itunes:summary>Søvndyssende godnathistorier om alt det kedelige mellem himmel og jord. Som i din yndlingspodcast læses hver fortælling op to eller tre gange, efterfulgt af noget roligt musik.</itunes:summary>
     <itunes:author>Anders</itunes:author>
     <itunes:image href="https://anderswilhem-hub.github.io/godnat/cover2.jpg"/>
@@ -39,6 +39,15 @@
         <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/03-detoffentlige.mp3" length="47925727" type="audio/mpeg"/>
         <guid isPermaLink="false">anders-og-godnat-03-detoffentlige.mp3</guid>
         <pubDate>Sat, 19 Dec 2026 11:41:25 +0000</pubDate>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+      <item>
+        <title>Specialafsnit - Kim fortæller om Lotte, Jonas og Mia fra Spektakelmagergade</title>
+        <description>I dette afsnit læses Astrid Lindgren-klassikeren op af selveste far Kim, og forhåbentligt får det dig til at føle som et ansvars- og bekymringsløst barn igen.</description>
+        <itunes:episode>8</itunes:episode>
+        <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/08-spektakelmagergade.mp3" length="28573381" type="audio/mpeg"/>
+        <guid isPermaLink="false">anders-og-godnat-08-spektakelmagergade.mp3</guid>
+        <pubDate>Sun, 20 Dec 2026 14:03:29 +0000</pubDate>
         <itunes:explicit>false</itunes:explicit>
       </item>
 
