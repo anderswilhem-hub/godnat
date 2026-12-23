@@ -5,8 +5,8 @@
     <link>https://anderswilhem-hub.github.io/godnat/</link>
     <atom:link href="https://anderswilhem-hub.github.io/godnat/feed.xml" rel="self" type="application/rss+xml"/>
     <language>da</language>
-    <description>Søvndyssende godnathistorier om alt det kedelige mellem himmel og jord. Som i din yndlingspodcast, læses hver fortælling op to eller tre gange, efterfulgt af noget roligt musik.</description>
-    <itunes:summary>Søvndyssende godnathistorier om alt det kedelige mellem himmel og jord. Som i din yndlingspodcast læses hver fortælling op to eller tre gange, efterfulgt af noget roligt musik.</itunes:summary>
+    <description>Søvndyssende godnathistorier om alt mellem himmel og jord. Som i din yndlingspodcast, læses hver fortælling op to eller tre gange, efterfulgt af noget roligt musik.</description>
+    <itunes:summary>Søvndyssende godnathistorier om alt mellem himmel og jord. Som i din yndlingspodcast læses hver fortælling op to eller tre gange, efterfulgt af noget roligt musik.</itunes:summary>
     <itunes:author>Anders</itunes:author>
     <itunes:image href="https://anderswilhem-hub.github.io/godnat/cover2.jpg"/>
     <image><url>https://anderswilhem-hub.github.io/godnat/cover2.jpg</url><title>Nans og godnat</title><link>https://anderswilhem-hub.github.io/godnat/</link></image>
@@ -15,48 +15,48 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
       <item>
-        <title>Tre par uldsokker og et arvesmykke</title>
-        <description>En kedelig rejseberetning fra en lang, lang vandretur</description>
-        <itunes:episode>2</itunes:episode>
-        <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/02-vandreturen.mp3" length="28817678" type="audio/mpeg"/>
-        <guid isPermaLink="false">anders-og-godnat-02-vandreturen.mp3</guid>
-        <pubDate>Sat, 19 Dec 2026 20:33:43 +0000</pubDate>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-      <item>
         <title>Hvordan man laver en podcast</title>
         <description>Historien om hvordan denne podcast blev til, og de meget kedelige detaljer om lydredigering.</description>
         <itunes:episode>1</itunes:episode>
         <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/01-podcast.mp3" length="28755820" type="audio/mpeg"/>
         <guid isPermaLink="false">anders-og-godnat-01-podcast.mp3</guid>
-        <pubDate>Sat, 19 Dec 2026 20:14:07 +0000</pubDate>
+        <pubDate>Sat, 19 Dec 2026 01:00:00 +0000</pubDate>
         <itunes:explicit>false</itunes:explicit>
-      </item>
+      </item>  
       <item>
         <title>Anders arbejder i det offentlige</title>
         <description>En historie om en meget almindelig, og meget kedelig arbejdsdag i det offentlige.</description>
-        <itunes:episode>3</itunes:episode>
+        <itunes:episode>2</itunes:episode>
         <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/03-detoffentlige.mp3" length="47925727" type="audio/mpeg"/>
         <guid isPermaLink="false">anders-og-godnat-03-detoffentlige.mp3</guid>
-        <pubDate>Sat, 19 Dec 2026 11:41:25 +0000</pubDate>
+        <pubDate>Tue, 19 Dec 2026 02:00:00 +0000</pubDate>
         <itunes:explicit>false</itunes:explicit>
       </item>
       <item>
         <title>Samsøs historie</title>
         <description>Historien om Samsø, fra første tegn på bebyggelse til dens nuværende status som CO2-neutral energiø</description>
-        <itunes:episode>6</itunes:episode>
+        <itunes:episode>3</itunes:episode>
         <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/06-samsoe.mp3" length="29191543" type="audio/mpeg"/>
         <guid isPermaLink="false">anders-og-godnat-06-samsoe.mp3</guid>
-        <pubDate>Sun, 20 Dec 2026 14:40:38 +0000</pubDate>
+        <pubDate>Tue, 19 Dec 2026 03:00:00 +0000</pubDate>
         <itunes:explicit>false</itunes:explicit>
       </item>
       <item>
         <title>Hurlumhej på kontoret</title>
         <description>I dette afsnit følger vi nogle helt normale mennesker på et helt normalt kontor på en helt normal dag</description>
-        <itunes:episode>7</itunes:episode>
+        <itunes:episode>4</itunes:episode>
         <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/07-hurlumhejpaakontoret.mp3" length="27933141" type="audio/mpeg"/>
         <guid isPermaLink="false">anders-og-godnat-07-hurlumhejpaakontoret.mp3</guid>
-        <pubDate>Wed, 23 Dec 2026 19:53:45 +0000</pubDate>
+        <pubDate>Tue, 19 Dec 2026 04:00:00 +0000</pubDate>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+      <item>
+        <title>Specialafsnit - Ast læser 10 sikre spisesvampe af Martin Hansen</title>
+        <description>I 2021 udgav Martin Hansen sin bog; 10 sikre spisesvampe, og i dag/aften/nat når den ud til dine øregange i kraft af Asts nænsomme oplæsning af bogen. God lytning, og godnat fra os &lt;3</description>
+        <itunes:episode>5</itunes:episode>
+        <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/10-spisesvampe.mp3" length="37879509" type="audio/mpeg"/>
+        <guid isPermaLink="false">anders-og-godnat-10-spisesvampe.mp3</guid>
+        <pubDate>Tue, 19 Dec 2026 05:00:00 +0000</pubDate>
         <itunes:explicit>false</itunes:explicit>
       </item>
       <item>
@@ -65,7 +65,7 @@
         <itunes:episode>8</itunes:episode>
         <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/08-spektakelmagergade.mp3" length="28573381" type="audio/mpeg"/>
         <guid isPermaLink="false">anders-og-godnat-08-spektakelmagergade.mp3</guid>
-        <pubDate>Sun, 20 Dec 2026 14:03:29 +0000</pubDate>
+        <pubDate>Tue, 19 Dec 2026 08:00:00 +0000</pubDate>
         <itunes:explicit>false</itunes:explicit>
       </item>
       <item>
@@ -74,18 +74,18 @@
         <itunes:episode>9</itunes:episode>
         <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/09-OuranHighSchoolHostClub.mp3" length="28030485" type="audio/mpeg"/>
         <guid isPermaLink="false">anders-og-godnat-09-OuranHighSchoolHostClub.mp3</guid>
-        <pubDate>Wed, 23 Dec 2026 18:45:42 +0000</pubDate>
+        <pubDate>Tue, 19 Dec 2026 09:00:00 +0000</pubDate>
         <itunes:explicit>false</itunes:explicit>
       </item>
       <item>
-        <title>Specialafsnit - Ast læser 10 sikre spisesvampe af Martin Hansen</title>
-        <description>I 2021 udgav Martin Hansen sin bog; 10 sikre spisesvampe, og i dag/aften/nat når den ud til dine øregange i kraft af Asts nænsomme oplæsning af bogen. God lytning, og godnat fra os &lt;3</description>
+        <title>Tre par uldsokker og et arvesmykke</title>
+        <description>En kedelig rejseberetning fra en lang, lang vandretur</description>
         <itunes:episode>10</itunes:episode>
-        <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/10-spisesvampe.mp3" length="37879509" type="audio/mpeg"/>
-        <guid isPermaLink="false">anders-og-godnat-10-spisesvampe.mp3</guid>
-        <pubDate>Wed, 23 Dec 2026 19:14:03 +0000</pubDate>
+        <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/02-vandreturen.mp3" length="28817678" type="audio/mpeg"/>
+        <guid isPermaLink="false">anders-og-godnat-02-vandreturen.mp3</guid>
+        <pubDate>Tue, 19 Dec 2026 10:00:00 +0000</pubDate>
         <itunes:explicit>false</itunes:explicit>
-      </item>
+      </item> 
 
   </channel>
 </rss>
