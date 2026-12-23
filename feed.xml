@@ -51,6 +51,15 @@
         <itunes:explicit>false</itunes:explicit>
       </item>
       <item>
+        <title>Hurlumhej på kontoret</title>
+        <description>I dette afsnit følger vi nogle helt normale mennesker på et helt normalt kontor på en helt normal dag</description>
+        <itunes:episode>7</itunes:episode>
+        <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/07-hurlumhejpaakontoret.mp3" length="27933141" type="audio/mpeg"/>
+        <guid isPermaLink="false">anders-og-godnat-07-hurlumhejpaakontoret.mp3</guid>
+        <pubDate>Wed, 23 Dec 2026 19:53:45 +0000</pubDate>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+      <item>
         <title>Specialafsnit - Kim fortæller om Lotte, Jonas og Mia fra Spektakelmagergade</title>
         <description>I dette afsnit læses Astrid Lindgren-klassikeren op af selveste far Kim, og forhåbentligt får det dig til at føle som et ansvars- og bekymringsløst barn igen.</description>
         <itunes:episode>8</itunes:episode>
@@ -63,7 +72,6 @@
         <title>Specialafsnit - Sof fortæller om Ouran High School Host Club</title>
         <description>I denne særudgave fortæller Soffeloffen om sin yndlingsanime i et langsomt tempo. Andreas synes at det er kedeligt, og forhåbentligt er det også nok til at få dig til at falde i søvn og drømme dig væk til et ophold på Ouran Academy.</description>
         <itunes:episode>9</itunes:episode>
-        <itunes:image href="https://anderswilhem-hub.github.io/godnat/episodes/sof_img.jpg"/>
         <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/09-OuranHighSchoolHostClub.mp3" length="28030485" type="audio/mpeg"/>
         <guid isPermaLink="false">anders-og-godnat-09-OuranHighSchoolHostClub.mp3</guid>
         <pubDate>Wed, 23 Dec 2026 18:45:42 +0000</pubDate>
@@ -73,7 +81,6 @@
         <title>Specialafsnit - Ast læser 10 sikre spisesvampe af Martin Hansen</title>
         <description>I 2021 udgav Martin Hansen sin bog; 10 sikre spisesvampe, og i dag/aften/nat når den ud til dine øregange i kraft af Asts nænsomme oplæsning af bogen. God lytning, og godnat fra os &lt;3</description>
         <itunes:episode>10</itunes:episode>
-        <itunes:image href="https://anderswilhem-hub.github.io/godnat/episodes/ast_img.jpg"/>
         <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/10-spisesvampe.mp3" length="37879509" type="audio/mpeg"/>
         <guid isPermaLink="false">anders-og-godnat-10-spisesvampe.mp3</guid>
         <pubDate>Wed, 23 Dec 2026 19:14:03 +0000</pubDate>
