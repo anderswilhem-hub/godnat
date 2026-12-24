@@ -20,7 +20,7 @@
         <itunes:episode>1</itunes:episode>
         <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/01-podcast.mp3" length="28755820" type="audio/mpeg"/>
         <guid isPermaLink="false">anders-og-godnat-01-podcast.mp3</guid>
-        <pubDate>Sat, 19 Dec 2026 01:00:00 +0000</pubDate>
+        <pubDate>Tue, 01 Dec 2026 01:00:00 +0000</pubDate>
         <itunes:explicit>false</itunes:explicit>
       </item>  
       <item>
@@ -29,7 +29,7 @@
         <itunes:episode>2</itunes:episode>
         <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/03-detoffentlige.mp3" length="47925727" type="audio/mpeg"/>
         <guid isPermaLink="false">anders-og-godnat-03-detoffentlige.mp3</guid>
-        <pubDate>Tue, 19 Dec 2026 02:00:00 +0000</pubDate>
+        <pubDate>Tue, 01 Dec 2026 02:00:00 +0000</pubDate>
         <itunes:explicit>false</itunes:explicit>
       </item>
       <item>
@@ -38,7 +38,7 @@
         <itunes:episode>3</itunes:episode>
         <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/06-samsoe.mp3" length="29191543" type="audio/mpeg"/>
         <guid isPermaLink="false">anders-og-godnat-06-samsoe.mp3</guid>
-        <pubDate>Tue, 19 Dec 2026 03:00:00 +0000</pubDate>
+        <pubDate>Tue, 01 Dec 2026 03:00:00 +0000</pubDate>
         <itunes:explicit>false</itunes:explicit>
       </item>
       <item>
@@ -47,7 +47,7 @@
         <itunes:episode>4</itunes:episode>
         <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/07-hurlumhejpaakontoret.mp3" length="27933141" type="audio/mpeg"/>
         <guid isPermaLink="false">anders-og-godnat-07-hurlumhejpaakontoret.mp3</guid>
-        <pubDate>Tue, 19 Dec 2026 04:00:00 +0000</pubDate>
+        <pubDate>Tue, 01 Dec 2026 04:00:00 +0000</pubDate>
         <itunes:explicit>false</itunes:explicit>
       </item>
       <item>
@@ -56,37 +56,46 @@
         <itunes:episode>5</itunes:episode>
         <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/10-spisesvampe.mp3" length="37879509" type="audio/mpeg"/>
         <guid isPermaLink="false">anders-og-godnat-10-spisesvampe.mp3</guid>
-        <pubDate>Tue, 19 Dec 2026 05:00:00 +0000</pubDate>
+        <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
         <itunes:explicit>false</itunes:explicit>
       </item>
       <item>
         <title>Specialafsnit - Kim fortæller om Lotte, Jonas og Mia fra Spektakelmagergade</title>
         <description>I dette afsnit læses Astrid Lindgren-klassikeren op af selveste far Kim, og forhåbentligt får det dig til at føle som et ansvars- og bekymringsløst barn igen.</description>
-        <itunes:episode>8</itunes:episode>
+        <itunes:episode>6</itunes:episode>
         <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/08-spektakelmagergade.mp3" length="28573381" type="audio/mpeg"/>
         <guid isPermaLink="false">anders-og-godnat-08-spektakelmagergade.mp3</guid>
-        <pubDate>Tue, 19 Dec 2026 08:00:00 +0000</pubDate>
+        <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
         <itunes:explicit>false</itunes:explicit>
       </item>
-      
+
       <item>
         <title>Specialafsnit - Sof fortæller om Ouran High School Host Club</title>
         <description>I denne særudgave fortæller Soffeloffen om sin yndlingsanime i et langsomt tempo. Andreas synes at det er kedeligt, og forhåbentligt er det også nok til at få dig til at falde i søvn og drømme dig væk til et ophold på Ouran Academy.</description>
-        <itunes:episode>9</itunes:episode>
+        <itunes:episode>7</itunes:episode>
         <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/09-OuranHighSchoolHostClub.mp3" length="28030485" type="audio/mpeg"/>
         <guid isPermaLink="false">anders-og-godnat-09-OuranHighSchoolHostClub.mp3</guid>
-        <pubDate>Tue, 19 Dec 2026 09:00:00 +0000</pubDate>
+        <pubDate>Tue, 01 Dec 2026 07:00:00 +0000</pubDate>
         <itunes:explicit>false</itunes:explicit>
       </item>
       <item>
         <title>Tre par uldsokker og et arvesmykke</title>
         <description>En kedelig rejseberetning fra en lang, lang vandretur</description>
-        <itunes:episode>10</itunes:episode>
+        <itunes:episode>8</itunes:episode>
         <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/02-vandreturen.mp3" length="28817678" type="audio/mpeg"/>
         <guid isPermaLink="false">anders-og-godnat-02-vandreturen.mp3</guid>
-        <pubDate>Tue, 19 Dec 2026 10:00:00 +0000</pubDate>
+        <pubDate>Tue, 01 Dec 2026 8:00:00 +0000</pubDate>
         <itunes:explicit>false</itunes:explicit>
       </item> 
+      <item>
+        <title>Den lille prins - Del 1</title>
+        <description>I dette afsnit oplæses de første 5 kapitler af Antoine de Saint-Exupérys klassiske bog, Den Lille Prins. God fornøjelse, og god sovning herfra.</description>
+        <itunes:episode>9</itunes:episode>
+        <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/11-denlilleprinsdel1.mp3" length="29028885" type="audio/mpeg"/>
+        <guid isPermaLink="false">anders-og-godnat-11-denlilleprinsdel1.mp3</guid>
+        <pubDate>Tue, 01 Dec 2026 9:00:00 +0000</pubDate>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
 
   </channel>
 </rss>
