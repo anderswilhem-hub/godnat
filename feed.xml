@@ -96,6 +96,14 @@
         <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
         <itunes:explicit>false</itunes:explicit>
       </item>
-
+      <item>
+        <title>Snemanden af HC Andersen</title>
+        <description>En juleoplæsning af fortællingen &quot;Snemanden&quot; af HC Andersen. Glædelig jul snutten, og sov rigtigt godt &lt;3</description>
+        <itunes:episode>10</itunes:episode>
+        <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/12-snemanden.mp3" length="16203776" type="audio/mpeg"/>
+        <guid isPermaLink="false">anders-og-godnat-12-snemanden.mp3</guid>
+        <pubDate>Thu, 24 Dec 2026 12:37:41 +0000</pubDate>
+        <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
