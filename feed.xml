@@ -84,7 +84,7 @@
         <itunes:episode>8</itunes:episode>
         <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/02-vandreturen.mp3" length="28817678" type="audio/mpeg"/>
         <guid isPermaLink="false">anders-og-godnat-02-vandreturen.mp3</guid>
-        <pubDate>Tue, 01 Dec 2026 8:00:00 +0000</pubDate>
+        <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
         <itunes:explicit>false</itunes:explicit>
       </item> 
       <item>
@@ -93,7 +93,7 @@
         <itunes:episode>9</itunes:episode>
         <enclosure url="https://anderswilhem-hub.github.io/godnat/episodes/11-denlilleprinsdel1.mp3" length="29028885" type="audio/mpeg"/>
         <guid isPermaLink="false">anders-og-godnat-11-denlilleprinsdel1.mp3</guid>
-        <pubDate>Tue, 01 Dec 2026 9:00:00 +0000</pubDate>
+        <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
         <itunes:explicit>false</itunes:explicit>
       </item>
 
